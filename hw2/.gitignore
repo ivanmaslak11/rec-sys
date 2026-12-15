@@ -1,0 +1,27 @@
+# Данные и результаты экспериментов
+data/
+artifacts/
+weights/
+checkpoints/
+catboost_info/
+*.gz
+*.part
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.cbm
+*.safetensors
+
+# Локальное окружение и кеши
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.cache/
+.pytest_cache/
+.DS_Store
